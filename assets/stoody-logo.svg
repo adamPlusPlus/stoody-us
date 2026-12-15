@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Stoody">
+  <rect width="32" height="32" rx="7" fill="#ffffff" stroke="#000000" stroke-width="1.5" />
+  <rect x="3.75" y="5.25" width="15" height="17.5" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+  <rect x="7.35" y="8.5" width="15" height="17.5" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+  <rect x="10.95" y="11.75" width="15" height="17.5" rx="2.5" fill="#ffffff" stroke="#000000" stroke-width="1.55" />
+  <line x1="13.35" y1="15.6" x2="23.35" y2="15.6" stroke="#000000" stroke-width="1.25" stroke-linecap="round" />
+  <line x1="13.35" y1="18.85" x2="20.35" y2="18.85" stroke="#000000" stroke-width="1.05" stroke-linecap="round" />
+</svg>
